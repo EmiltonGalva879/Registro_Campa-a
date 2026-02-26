@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registrar Persona</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+<body>
+
+<div class="container">
+<h1>Registro de Asistencia</h1>
+
+<input type="text" id="nombrePersona" placeholder="Nombre Completo">
+<input type="text" id="direccion" placeholder="Dirección de Residencia">
+<input type="text" id="telefono" placeholder="Teléfono de Contacto">
+
+<label>Tipo de Asistencia:</label>
+<select id="tipo" onchange="toggleAcompanante()">
+    <option value="Asistió solo">Asistió solo</option>
+    <option value="Asistió acompañado">Asistió acompañado</option>
+</select>
+
+<input type="text" id="acompanante" placeholder="Nombre del acompañante" disabled>
+
+<button onclick="guardarRegistro()">Registrar Asistencia</button>
+<button onclick="volver()">Volver</button>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

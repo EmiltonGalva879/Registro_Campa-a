@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro Campaña</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Registro Campaña</h1>
+    <h3>Iglesia Adventista del Séptimo Día</h3>
+
+    <h2>Registrar Iglesia</h2>
+    <input type="text" id="nombre" placeholder="Nombre de la Iglesia">
+    <input type="text" id="pais" placeholder="País">
+    <input type="text" id="ciudad" placeholder="Ciudad">
+    <input type="email" id="email" placeholder="Correo">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button onclick="registrar()">Registrar Iglesia</button>
+
+    <h2>Iniciar Sesión</h2>
+    <input type="email" id="loginEmail" placeholder="Correo">
+    <input type="password" id="loginPassword" placeholder="Contraseña">
+    <button onclick="login()">Iniciar Sesión</button>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

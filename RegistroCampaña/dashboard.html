@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Panel</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Panel Principal</h1>
+    <button onclick="irRegistro()">Nuevo Registro</button>
+    <button onclick="logout()">Cerrar Sesión</button>
+
+    <h2>Personas Registradas</h2>
+    <div id="lista"></div>
+</div>
+
+<script src="js/app.js"></script>
+<script>cargarRegistros();</script>
+</body>
+</html>
